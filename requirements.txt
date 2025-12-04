@@ -1,0 +1,8 @@
+#packages needed
+langchain
+wikipedia
+langchain-community
+langchain-openai
+lancghain-anthropic
+python-dotenv
+pydantic
